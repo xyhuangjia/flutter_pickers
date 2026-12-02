@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_pickers/address_picker/locations_data.dart';
 import 'package:flutter_pickers/pickers.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   testWidgets('Address Picker keeps addAllItem local to the open picker', (

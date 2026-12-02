@@ -1,4 +1,12 @@
 
+## [2.2.5]
+* Support Flutter 3.50.x without requiring 3.50 as the minimum; the minimum is 3.44.0.
+* Follow the `intl` version pinned by `flutter_localizations` across Flutter versions.
+* Migrate UI imports to the official `material_ui` and `cupertino_ui` packages.
+* Use the new Material/Cupertino localization delegates with the standalone UI packages.
+* Replace legacy `var` parameter declarations for Dart 3.14 compatibility.
+* Document the pure-Dart implementation scope for future OHOS support.
+
 
 ## [2.2.0]
 * sdk update to >=2.17.0 <4.0.0

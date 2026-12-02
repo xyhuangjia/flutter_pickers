@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_pickers/l10n/generated/app_localizations.dart';
 import 'package:flutter_pickers/time_picker/model/date_type.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 后缀标签
 class Suffix {

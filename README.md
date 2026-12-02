@@ -36,6 +36,23 @@ $ flutter packages get
 import 'package:flutter_pickers/pickers.dart';
 ```
 
+## 环境兼容
+- 兼容 Flutter `3.50.x`，不将 `3.50` 设为最低版本
+- 最低 Flutter 版本为官方 `material_ui` / `cupertino_ui` 兼容下限 `3.44.0`，不设置版本上限
+- Dart `>=3.12.0 <4.0.0`
+- 库代码为纯 Dart 实现，不包含原生插件、平台通道或平台工程目录
+- UI 使用 Flutter 官方 `material_ui` / `cupertino_ui` 包，不依赖社区第三方 UI 或平台插件
+- 国际化使用 `flutter_localizations` 锁定的 `intl` 版本，避免跨 Flutter 版本的依赖冲突
+- 平台无关的实现可直接跟随 Flutter OHOS 工具链用于鸿蒙适配
+
+## 国际化
+```dart
+MaterialApp(
+  localizationsDelegates: PickersLocalizations.localizationsDelegates,
+  supportedLocales: PickersLocalizations.supportedLocales,
+)
+```
+
 
 
 ## 目录

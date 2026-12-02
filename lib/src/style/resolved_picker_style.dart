@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_pickers/style/picker_style.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Resolves a mutable public [PickerStyle] into the immutable snapshot used by
 /// one open picker.

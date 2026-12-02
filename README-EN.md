@@ -36,6 +36,23 @@ $ flutter packages get
 import 'package:flutter_pickers/pickers.dart';
 ```
 
+## Compatibility
+- Supports Flutter `3.50.x` without making `3.50` the minimum version
+- The minimum is Flutter `3.44.0`, the compatibility floor of the official `material_ui` / `cupertino_ui` packages; there is no upper bound
+- Dart `>=3.12.0 <4.0.0`
+- Pure Dart implementation with no native plugins, platform channels, or platform project directories
+- Uses the official Flutter `material_ui` / `cupertino_ui` packages, with no community UI packages or platform plugins
+- Internationalization follows the `intl` version pinned by `flutter_localizations`, avoiding cross-version dependency conflicts
+- The platform-independent implementation is ready to follow the Flutter OHOS toolchain when HarmonyOS support is added
+
+## Internationalization
+```dart
+MaterialApp(
+  localizationsDelegates: PickersLocalizations.localizationsDelegates,
+  supportedLocales: PickersLocalizations.supportedLocales,
+)
+```
+
 
 
 ## Table of Contents

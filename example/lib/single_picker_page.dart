@@ -1,11 +1,11 @@
 import 'package:example/widget/my_app_bar.dart';
 import 'package:example/widget/my_text.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter_pickers/more_pickers/init_data.dart';
 import 'package:flutter_pickers/pickers.dart';
 import 'package:flutter_pickers/style/default_style.dart';
 import 'package:flutter_pickers/style/picker_style.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SinglePickerPage extends StatefulWidget {
   const SinglePickerPage({super.key});
@@ -101,7 +101,7 @@ class _SinglePickerPageState extends State<SinglePickerPage> {
     );
   }
 
-  Widget _item(title, var data, var selectData, {String? label}) {
+  Widget _item(title, dynamic data, dynamic selectData, {String? label}) {
     return Column(
       children: [
         Material(
@@ -127,7 +127,7 @@ class _SinglePickerPageState extends State<SinglePickerPage> {
     );
   }
 
-  void _onClickItem(var data, var selectData, {String? label}) {
+  void _onClickItem(dynamic data, dynamic selectData, {String? label}) {
     Pickers.showSinglePicker(
       context,
       data: data,

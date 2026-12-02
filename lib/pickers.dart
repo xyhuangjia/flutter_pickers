@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_pickers/address_picker/route/address_picker_route.dart';
 import 'package:flutter_pickers/l10n/generated/app_localizations.dart';
 import 'package:flutter_pickers/more_pickers/init_data.dart';
@@ -8,6 +7,7 @@ import 'package:flutter_pickers/more_pickers/route/single_picker_route.dart';
 import 'package:flutter_pickers/src/style/resolved_picker_style.dart';
 import 'package:flutter_pickers/style/default_style.dart';
 import 'package:flutter_pickers/style/picker_style.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_pickers/time_picker/model/date_mode.dart';
 import 'package:flutter_pickers/time_picker/model/pduration.dart';
 import 'package:flutter_pickers/time_picker/model/suffix.dart';
@@ -15,6 +15,7 @@ import 'package:flutter_pickers/time_picker/route/date_picker_route.dart';
 import 'time_picker/model/date_item_model.dart';
 
 export 'pickers_locale.dart';
+export 'pickers_localizations.dart';
 export 'l10n/generated/app_localizations.dart';
 
 /// Flutter 选择器工具类

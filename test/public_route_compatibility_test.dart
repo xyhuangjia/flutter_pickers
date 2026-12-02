@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_pickers/address_picker/route/address_picker_route.dart';
 import 'package:flutter_pickers/more_pickers/route/multiple_link_picker_route.dart';
 import 'package:flutter_pickers/more_pickers/route/multiple_picker_route.dart';
@@ -8,6 +7,7 @@ import 'package:flutter_pickers/time_picker/model/date_mode.dart';
 import 'package:flutter_pickers/time_picker/model/pduration.dart';
 import 'package:flutter_pickers/time_picker/route/date_picker_route.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   test('legacy public picker route constructors remain source compatible', () {

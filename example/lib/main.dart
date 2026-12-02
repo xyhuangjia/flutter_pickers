@@ -4,7 +4,8 @@ import 'package:example/multiple_picker_page.dart';
 import 'package:example/style_picker_page.dart';
 import 'package:example/widget/my_app_bar.dart';
 import 'package:example/widget/my_text.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter_pickers/pickers.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'address_picker_page.dart';
 import 'single_picker_page.dart';
@@ -20,6 +21,8 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Flutter Demo',
+      localizationsDelegates: PickersLocalizations.localizationsDelegates,
+      supportedLocales: PickersLocalizations.supportedLocales,
       theme: ThemeData(
         primaryColor: Color(0xFF566FD5),
         visualDensity: VisualDensity.adaptivePlatformDensity,

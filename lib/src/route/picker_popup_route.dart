@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_pickers/src/style/resolved_picker_style.dart';
 import 'package:flutter_pickers/style/picker_style.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Shared popup lifecycle and page assembly for every picker route.
 abstract class PickerPopupRoute<T> extends PopupRoute<T> {

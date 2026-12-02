@@ -60,7 +60,7 @@ class PDuration {
     second = thisInstant.second;
   }
 
-  void setSingle(DateType dateType, var value) {
+  void setSingle(DateType dateType, dynamic value) {
     switch (dateType) {
       case DateType.year:
         year = value;

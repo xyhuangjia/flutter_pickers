@@ -4,8 +4,11 @@ analyzer:
   exclude:
     - lib/address_picker/locations_data.dart
     - lib/l10n/generated/**
+    - build/**
   errors:
     # Keep the published package compatible while legacy call sites migrate.
     prefer_const_constructors: ignore
+    # Public parameter names intentionally differ from private backing fields.
+    prefer_initializing_formals: ignore
     prefer_single_quotes: ignore
     unnecessary_parenthesis: ignore
